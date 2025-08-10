@@ -1,0 +1,29 @@
+#text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-shadow: 2px 2px 2px black;
+    z-index: 10;
+    color: white;
+    text-align: center;
+}
+
+
+
+#img1 {
+    top: 50px;
+    left: 10%;
+    width: 40rem;
+    height: 20rem;
+}
+
+#img2 {
+    top: 50px;
+    left: 70%;
+}
+
+#img3 {
+    top: 50px;
+    left: 40%;
+}

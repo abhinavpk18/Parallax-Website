@@ -1,0 +1,221 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#Search {
+    margin-left: 10rem;
+    width: 25rem;
+}
+
+body {
+    background-color: aliceblue;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+span {
+    margin-left: -157px;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    margin-top: -50px;
+    z-index: 1;
+}
+
+nav a {
+    text-decoration: none;
+    text-decoration-color: blue;
+    color: white;
+
+}
+
+nav a:hover {
+    text-decoration: underline;
+    text-decoration-color: orange;
+    text-decoration-thickness: 3px;
+}
+
+
+
+.maincontent {
+
+    width: 100%;
+    pointer-events: none;
+}
+
+#text {
+    text-shadow: 2px 2px 2px black;
+    margin-bottom: 2rem;
+    margin-top: 5rem;
+}
+
+.images {
+    position: relative;
+    width: 36rem;
+}
+
+#AboutUs {
+    text-shadow: 2px 2px 2px white;
+}
+
+#aboutustext {
+    text-shadow: 2px 2px #ddd;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-size: 1.2rem;
+}
+
+#text2 {
+    text-shadow: 2px 2px 2px white;
+}
+
+#text3 {
+    text-shadow: 2px 2px 2px black;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+
+}
+
+.choose {
+    background-color: rgb(244, 243, 240);
+}
+
+#text4 {
+    text-shadow: 2px 2px 2px black;
+
+
+}
+
+.Location {
+    background-color: rgb(244, 243, 240);
+}
+.places{
+      font-family: "Playwrite AU QLD", cursive;
+
+}
+.iconCollection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5%;
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0px 10px;
+}
+
+.anime1 {
+  color: black;
+  font-size: 2rem;
+}
+.anime2 {
+  color: black;
+  font-size: 2rem;
+}
+.anime3 {
+  color: black;
+  font-size: 2rem;
+}
+.anime4 {
+  color: black;
+  font-size: 2rem;
+}
+.anime5 {
+  color: black;
+  font-size: 2rem;
+}
+.anime6 {
+  color: black;
+  font-size: 2rem;
+}
+
+
+.icon:hover {
+  background-image: linear-gradient(to bottom right, rgb(47, 52, 15), blue);
+}
+
+.icon:hover .anime1 {
+  color: rgb(243, 239, 239);
+  animation: animation 5s;
+}
+.icon:hover .anime2 {
+  color: #fd00cd;
+  animation: animation 5s;
+}
+.icon:hover .anime3 {
+  color: rgb(235, 231, 231);
+  animation: animation 5s;
+}
+.icon:hover .anime4 {
+  color: rgb(228, 13, 13);
+  animation: animation 5s;
+}
+.icon:hover .anime5 {
+  color: white;
+  animation: animation 5s;
+}
+.icon:hover .anime6 {
+  color: rgb(230, 9, 9);
+  animation: animation 5s;
+}
+
+
+
+@keyframes animation {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+
+  20% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  40% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+
+  60% {
+    transform: translateX(0%);
+    opacity: 1;
+  }
+
+  80% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0%);
+    opacity: 1;
+  }
+}
+#text5{
+        text-shadow: 2px 2px 2px black;
+
+
+}
+.place{
+      font-family: "Playwrite HU", cursive;
+    
+}
